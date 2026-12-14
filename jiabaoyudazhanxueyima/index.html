@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贾宝玉大战薛姨妈_红楼梦同人小说_古典人物新编</title>
+<meta name="description" content="贾宝玉大战薛姨妈主题同人创作站，收录红楼梦人物新编章节、人物解析、情节点评与创作手记，呈现贾宝玉与薛姨妈之间别开生面的文学想象。">
+<meta name="keywords" content="贾宝玉大战薛姨妈,红楼梦同人,贾宝玉,薛姨妈,古典人物新编">
+<link rel="canonical" href="https://www.baoyu-dazhan.com/">
+<meta property="og:title" content="贾宝玉大战薛姨妈_红楼梦同人小说_古典人物新编">
+<meta property="og:description" content="贾宝玉大战薛姨妈主题同人创作站，收录红楼梦人物新编章节、人物解析与情节点评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#7a2e3a;
+  --primary-dark:#5a1f29;
+  --primary-light:#a84b59;
+  --accent:#c89a3c;
+  --ink:#23272b;
+  --ink-soft:#4a5158;
+  --line:#dfd7d0;
+  --bg:#f6f2ee;
+  --card:#fffdfb;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(58,32,36,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.6vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{color:var(--primary-light);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,253,251,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.1rem,2.2vw,1.45rem);
+  font-weight:700;letter-spacing:.02em;color:var(--primary-dark);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:.22s;
+}
+nav.main a:hover,nav.main a:focus{background:#f0e5e4;color:var(--primary-dark);text-decoration:none}
+nav.main a.active{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;font-family:inherit;
+}
+.nav-toggle:hover{background:var(--primary-dark)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:
+    linear-gradient(120deg,rgba(58,20,26,.86),rgba(122,46,58,.74)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,9vw,6.5rem) 0;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:220px;
+  background:radial-gradient(ellipse at center,rgba(200,154,60,.35),transparent 70%);
+}
+.hero-inner{position:relative;z-index:2;max-width:54rem}
+.hero h1{
+  font-size:clamp(1.75rem,4.6vw,3.1rem);
+  line-height:1.3;margin:.2em 0 .5em;letter-spacing:.01em;
+}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  padding:.22rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.14em;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#f2e5e2;max-width:44rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#2b2113;font-weight:700}
+.btn-primary:hover{background:#dcae4c;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none;color:#fff}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .5rem;color:var(--primary-dark);
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.25em;bottom:.25em;width:5px;border-radius:3px;
+  background:linear-gradient(var(--primary),var(--accent));
+}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.alt{background:#efe8e3}
+
+/* grid cards */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(58,32,36,.16);border-color:#e2b7bd}
+.card h3{margin:.2em 0 .5em;font-size:1.08rem;color:var(--primary-dark)}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.96rem}
+.tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.06em;padding:.12rem .6rem;
+  border-radius:999px;background:#f3e2e2;color:var(--primary-dark);margin-bottom:.4rem;
+}
+.figure-card{padding:0;overflow:hidden}
+.figure-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.figure-card:hover img{transform:scale(1.05)}
+.figure-card .body{padding:1.1rem 1.2rem 1.3rem}
+
+/* chapter list */
+.chapters{display:grid;gap:1rem}
+.chapter{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;transition:.25s;
+}
+.chapter:hover{border-color:#e2b7bd;box-shadow:var(--shadow)}
+.chapter .no{
+  font-size:1.5rem;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;
+  min-width:2.4rem;text-align:center;
+}
+.chapter h3{margin:0 0 .2em;font-size:1.02rem}
+.chapter p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.chapter .meta{font-size:.82rem;color:#7c8086;white-space:nowrap}
+
+/* filter + search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.6rem .95rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary-light);outline:none;box-shadow:0 0 0 3px rgba(168,75,89,.18)}
+.search-box button,.chip-btn{
+  padding:.55rem 1.05rem;border-radius:999px;border:1px solid var(--primary);background:var(--primary);
+  color:#fff;cursor:pointer;font-family:inherit;font-size:.9rem;transition:.2s;
+}
+.search-box button:hover,.chip-btn:hover{background:var(--primary-dark)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);cursor:pointer;font-size:.88rem;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip.on{background:var(--primary);border-color:var(--primary);color:#fff}
+.empty{color:#7c8086;font-size:.92rem;padding:1.2rem 0;display:none}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:.2s;
+}
+details[open]{border-color:#e2b7bd;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--primary-dark);font-size:1rem;
+  list-style:none;position:relative;padding-right:2rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";position:absolute;right:.2rem;top:.75rem;color:var(--accent);
+  font-size:1.3rem;line-height:1;transition:transform .25s;
+}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.95rem}
+
+/* interaction */
+.act-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1.05rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;font-size:.9rem;transition:.2s;
+}
+.act:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.act.liked{background:#fbe8ea;border-color:#e0a3ac;color:#8c2f3d}
+.act.saved{background:#fdf3dd;border-color:#e0c383;color:#8a6516}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem;margin-top:1.2rem}
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+}
+.comment strong{color:var(--primary-dark);font-size:.94rem}
+.comment p{margin:.25rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#2a1a1d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.92rem;z-index:200;transition:transform .35s cubic-bezier(.2,.9,.3,1.2);
+  box-shadow:0 10px 28px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--primary);
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:var(--shadow);
+}
+#toTop.on{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary);color:#fff}
+
+/* footer */
+footer.site{background:#3a1b21;color:#e9d9d6;padding:2.6rem 0 1.6rem;font-size:.92rem}
+footer.site h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+.fot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.8rem}
+footer.site a{color:#e4c9c6}
+footer.site a:hover{color:#fff}
+.fot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;color:#bfa5a2;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* modal */
+.modal-back{
+  position:fixed;inset:0;background:rgba(30,16,20,.62);display:none;z-index:180;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-back.show{display:flex}
+.modal{
+  background:var(--card);border-radius:16px;max-width:36rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--primary-dark)}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal label{display:block;margin:.8rem 0 .3rem;font-size:.9rem;color:var(--ink-soft)}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.modal textarea{min-height:6rem;resize:vertical}
+.modal .close{float:right;background:none;border:0;font-size:1.4rem;color:#8a8f95;cursor:pointer;line-height:1}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .fot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{flex-basis:100%;order:3;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding-bottom:.6rem}
+  nav.main a{padding:.55rem .7rem;border-radius:8px}
+  .g3,.g2{grid-template-columns:1fr}
+  .chapter{grid-template-columns:auto 1fr;row-gap:.3rem}
+  .chapter .meta{grid-column:2;white-space:normal}
+  .fot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .g4{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"贾宝玉大战薛姨妈",
+  "url":"https://www.baoyu-dazhan.com/",
+  "description":"贾宝玉大战薛姨妈主题同人创作站，收录红楼梦人物新编章节、人物解析、情节点评与创作手记。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.baoyu-dazhan.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">贾宝玉大战<span>薛姨妈</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">故事缘起</a></li>
+        <li><a href="#chapters">章节连载</a></li>
+        <li><a href="#figures">人物解析</a></li>
+        <li><a href="#review">点评与反馈</a></li>
+        <li><a href="#faq">创作问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">红楼梦人物新编 · 长篇连载</span>
+      <h1>贾宝玉大战薛姨妈</h1>
+      <p class="lead">以大观园旧事为线索，把冷香丸、金锁、通灵宝玉与大观园灯火重新编排成一场别开生面的智力对局。这里是《贾宝玉大战薛姨妈》同人创作站，记录每一回章节、每一处伏笔，也记录读者与作者之间的往复讨论。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#chapters">开始阅读</a>
+        <a class="btn btn-ghost" href="#intro">了解创作背景</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>故事缘起：一场没有兵刃的交锋</h2>
+        <p>所谓“大战”，并非刀枪相见。贾宝玉与薛姨妈之间的较量，发生在言语、礼数、人情与体面之间，胜负往往取决于谁更懂得分寸。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="tag">创作缘起</span>
+          <h3>从一句玩笑开始</h3>
+          <p>原作里，薛姨妈是贾宝玉口中“姨妈”的亲称，虽无血缘，往来却极勤。她在梨香院、潇湘馆之间进退有度，既是长辈，也是旁观者。创作者把这种微妙的距离放大，写成一局又一局的问答应答，让贾宝玉的少年心性第一次撞上真正的世故。</p>
+          <p>《贾宝玉大战薛姨妈》的每一回都把冲突放在日常里：一碟果子、一句客套、一次留客，看似平常，实则暗藏机锋。</p>
+        </article>
+        <article class="card">
+          <span class="tag">世界设定</span>
+          <h3>大观园的另一条时间线</h3>
+          <p>故事沿用原有的人物关系，却把叙事重心从诗社与葬花移到“人情账”上。薛姨妈掌着薛家的体面，贾宝玉则守着一颗不肯低头的真心，两条线在宴席、节礼与医药往来中反复交汇。</p>
+          <p>读者能在这部新编里看到熟悉的诗句与器物，也能读到新添的对话与心理描写，既有旧梦，也有新意。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>章节连载：已更六回</h2>
+        <p>可按关键词筛选章节，或用搜索框直接查找回目、人物与话题。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索章节，如：冷香丸、金锁、宴席…" aria-label="搜索章节">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="章节标签筛选">
+          <button class="chip on" data-tag="全部">全部</button>
+          <button class="chip" data-tag="对话">对话</button>
+          <button class="chip" data-tag="器物">器物</button>
+          <button class="chip" data-tag="宴席">宴席</button>
+          <button class="chip" data-tag="医药">医药</button>
+        </div>
+      </div>
+
+      <div class="chapters" id="chapterList">
+        <article class="chapter" data-tag="对话" data-title="第一回 梨香院初问安 少年语无遮拦">
+          <div class="no">01</div>
+          <div>
+            <h3>第一回 梨香院初问安，少年语无遮拦</h3>
+            <p>贾宝玉登门请安，薛姨妈备下新茶，一句“近来可好”逗出满屋机锋，少年吐语天真，长辈含笑接招。</p>
+          </div>
+          <div class="meta">约 2100 字</div>
+        </article>
+        <article class="chapter" data-tag="器物" data-title="第二回 冷香丸对玉 金锁暗藏意">
+          <div class="no">02</div>
+          <div>
+            <h3>第二回 冷香丸对玉，金锁暗藏意</h3>
+            <p>薛姨妈取梨香丸细说配方，贾宝玉摸出通灵宝玉相示，两件器物并置案头，一场关于“缘”与“分”的问答就此展开。</p>
+          </div>
+          <div class="meta">约 2400 字</div>
+        </article>
+        <article class="chapter" data-tag="宴席" data-title="第三回 海棠宴前留客 一盏清茶定礼数">
+          <div class="no">03</div>
+          <div>
+            <h3>第三回 海棠宴前留客，一盏清茶定礼数</h3>
+            <p>宴席将近，薛姨妈执意留客，贾宝玉却在座次与寒暄里看出一层别样用意，进退之间步步小心。</p>
+          </div>
+          <div class="meta">约 2300 字</div>
+        </article>
+        <article class="chapter" data-tag="医药" data-title="第四回 药香满室 老方新解">
+          <div class="no">04</div>
+          <div>
+            <h3>第四回 药香满室，老方新解</h3>
+            <p>因天气转凉，薛姨妈命人熬药，席间谈起养生与心事。贾宝玉一句擅语惹笑，却也道破了长辈多年的隐忧。</p>
+          </div>
+          <div class="meta">约 2200 字</div>
+        </article>
+        <article class="chapter" data-tag="对话" data-title="第五回 院门夜话 各自藏心事">
+          <div class="no">05</div>
+          <div>
+            <h3>第五回 院门夜话，各自藏心事</h3>
+            <p>廊下灯影，薛姨妈与贾宝玉隔桌对坐，一个讲旧年往事，一个说今日烦恼，说到深处各自沉默。</p>
+          </div>
+          <div class="meta">约 2600 字</div>
+        </article>
+        <article class="chapter" data-tag="器物" data-title="第六回 匣中旧物 一番对答见真章">
+          <div class="no">06</div>
+          <div>
+            <h3>第六回 匣中旧物，一番对答见真章</h3>
+            <p>薛姨妈取出一只旧木匣，里面是数年前的书信与物件，贾宝玉一问一答，终于明白“大战”从未在地面。</p>
+          </div>
+          <div class="meta">约 2500 字</div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint">没有找到匹配的章节，试试“冷香丸”“宴席”或“对话”。</p>
+
+      <div class="act-bar" aria-label="内容互动">
+        <button class="act" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">328</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">★ 收藏</button>
+        <button class="act" id="copyBtn">⎘ 复制链接</button>
+        <button class="act" id="shareBtn">↗ 分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="figures">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>人物解析：少年与长辈的两副心肠</h2>
+        <p>没有绝对的对手，只有被礼教与性情推到桌前的两个人。以下从三个角度拆解《贾宝玉大战薛姨妈》中的人物脉络。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card figure-card">
+          <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=800&q=70" alt="贾宝玉大战薛姨妈人物解析：少年贾宝玉在园中思索的心境写照">
+          <div class="body">
+            <span class="tag">贾宝玉</span>
+            <h3>不肯长大的少年</h3>
+            <p>他敏感、好辩，也愿意低头认错。故事里，他一次次走进梨香院，嘴上说着“我不懂事”，心里却比谁都清楚分寸二字的分量。</p>
+          </div>
+        </article>
+        <article class="card figure-card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="贾宝玉大战薛姨妈人物解析：薛姨妈持家守礼的长辈形象">
+          <div class="body">
+            <span class="tag">薛姨妈</span>
+            <h3>把话说软的长辈</h3>
+            <p>她惯用笑语包裹道理，从不正面压人，却能让对方自己收回半句话。她的强硬藏在留客的一盏茶里，也藏在药香的耐心之中。</p>
+          </div>
+        </article>
+        <article class="card figure-card">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="贾宝玉大战薛姨妈情节伏笔：案头书卷与旧物所藏的往事情意">
+          <div class="body">
+            <span class="tag">伏笔</span>
+            <h3>匣中旧物与旧信</h3>
+            <p>旧木匣是整部连载的关键道具。它把多年前的一段往来牵回眼前，也让这场“大战”在第六回显露出原本的底色：不是输赢，而是彼此体谅。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>点评与读者反馈</h2>
+        <p>来自读者与作者的往复讨论，附有创作手记入口，可展开浏览每条留言。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>为什么这样写“大战”</h3>
+          <p>作者在创作手记里谈到：把冲突写进日常，比写进战场更难。贾宝玉大战薛姨妈，真正的较量是“谁先让对方觉得舒服”。这句话后来成了整部连载的写作准绳。</p>
+          <p>因此每一回都不设高下，只把两层心思摊开来给读者看，读完之后，读者往往能自己补出未写下的那几句。</p>
+        </article>
+        <article class="card">
+          <h3>读者常问的三个细节</h3>
+          <p>冷香丸的配方、旧木匣的来历、以及庙前相赠的那句诗，是评论区出现最多的三处。作者表示，旧木匣的线索会在第七回引出，诗意则刻意留白，交由读者自行体会。</p>
+          <p>相关伏笔已在章节标签中归入“器物”与“对话”两类，便于回看检索。</p>
+        </article>
+      </div>
+
+      <div class="act-bar">
+        <button class="act" id="toggleComments" aria-expanded="false" aria-controls="commentList">展开读者留言</button>
+        <button class="act" id="authorBtn">查看作者信息</button>
+        <button class="act" id="reportBtn">内容举报反馈</button>
+      </div>
+
+      <div class="comment-list" id="commentList" hidden>
+        <div class="comment">
+          <strong>林间读书</strong>
+          <p>第三回的座次描写太讲究了，反复看了两遍才咂摸出味道，原来留客也是一种试探。</p>
+        </div>
+        <div class="comment">
+          <strong>听雨阁主人</strong>
+          <p>把冷香丸和金锁并置案头那一段，器物之间的呼应写得克制，一点不喧哗。</p>
+        </div>
+        <div class="comment">
+          <strong>小满不出门</strong>
+          <p>第六回的旧木匣让我想起很多旧信。贾宝玉大战薛姨妈写到最后，赢的其实是两个人都没有说出口的那份体谅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>创作问答</h2>
+        <p>常见问题的简短回答，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>《贾宝玉大战薛姨妈》是独立长篇还是短篇合集？</summary>
+          <p>目前按连载处理，每回约 2000 至 2600 字，既可作为独立篇章阅读，也能顺序连读。已更六回，第七回将在近期更新，主线围绕旧木匣展开。</p>
+        </details>
+        <details>
+          <summary>为什么选用“大战”这样激烈的标题？</summary>
+          <p>“大战”是反讽式的用法。两位人物之间并无争斗，真正的交锋发生在礼数与人情的细微处。标题的张力，正是为了提醒读者去留意那些没有说出口的话。</p>
+        </details>
+        <details>
+          <summary>章节里的器物与药方是否都有出处可查？</summary>
+          <p>冷香丸、金锁、通灵宝玉均沿用经典文本中的设定，具体配方与对话做了文学化的补写。作者在创作手记中逐条标注了哪些是原有，哪些是新添。</p>
+        </details>
+        <details>
+          <summary>可以在转载或二次改编吗？</summary>
+          <p>欢迎注明出处的转载与讨论，二次改编请先通过站点投稿入口说明用途。涉及人物形象改写的，建议保留原有分寸感。</p>
+        </details>
+      </div>
+      <div class="act-bar">
+        <button class="act" id="submitBtn">投稿与建议入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fot-grid">
+      <div>
+        <h4>贾宝玉大战薛姨妈</h4>
+        <p>以古典人物新编为方向的同人创作站，记录《贾宝玉大战薛姨妈》的章节、人物解析与创作手记，欢迎同好交流。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <p><a href="#intro">故事缘起</a><br>
+        <a href="#chapters">章节连载</a><br>
+        <a href="#figures">人物解析</a><br>
+        <a href="#faq">创作问答</a></p>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <p>更新日期：2026 年 12 月 3 日<br>
+        连载状态：第六回已更<br>
+        内容方向：红楼梦人物新编</p>
+      </div>
+    </div>
+    <div class="fot-bottom">
+      <span>© 2026 贾宝玉大战薛姨妈 同人创作站</span>
+      <span>本站内容为文学创作，情节与人物设定仅供阅读欣赏</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle'),mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* active nav highlight */
+  var links=[].slice.call(document.querySelectorAll('nav.main a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);});
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){io.observe(s);});
+  }
+
+  /* chapters filter + search */
+  var items=[].slice.call(document.querySelectorAll('.chapter'));
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentTag='全部',currentQ='';
+
+  function applyFilter(){
+    var shown=0;
+    items.forEach(function(el){
+      var tagOk=currentTag==='全部'||el.dataset.tag===currentTag;
+      var qOk=!currentQ||el.dataset.title.indexOf(currentQ)>-1||el.textContent.indexOf(currentQ)>-1;
+      var ok=tagOk&&qOk;
+      el.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyHint.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');currentTag=c.dataset.tag;applyFilter();
+    });
+  });
+  function doSearch(){
+    currentQ=input.value.trim();
+    applyFilter();
+    if(currentQ&&emptyHint.style.display==='block'){showToast('没有匹配“'+currentQ+'”的章节');}
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  input.addEventListener('input',function(){currentQ=input.value.trim();applyFilter();});
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=String(parseInt(likeCount.textContent,10)+(liked?1:-1));
+    showToast(liked?'已点赞，谢谢支持':'已取消点赞');
+  });
+
+  /* save */
+  var saveBtn=document.getElementById('saveBtn'),saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.innerHTML=(saved?'★ 已收藏':'★ 收藏');
+    showToast(saved?'已加入收藏夹':'已取消收藏');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'推荐一读：贾宝玉大战薛姨妈',url:location.href})
+        .then(function(){showToast('分享成功');})
+        .catch(function(){showToast('分享已取消');});
+    }else{
+      showToast('已生成分享提示：可复制链接发给同好');
+    }
+  });
+
+  /* comments */
+  var toggleComments=document.getElementById('toggleComments'),commentList=document.getElementById('commentList');
+  toggleComments.addEventListener('click',function(){
+    var open=commentList.hidden;
+    commentList.hidden=!open;
+    toggleComments.setAttribute('aria-expanded',open?'true':'false');
+    toggleComments.textContent=open?'收起读者留言':'展开读者留言';
+  });
+
+  /* modal helpers */
+  var modalBack=document.getElementById('modalBack'),modalTitle=document.getElementById('modalTitle'),modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;modalBody.innerHTML=html;
+    modalBack.classList.add('show');document.getElementById('modalClose').focus();
+  }
+  function closeModal(){modalBack.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalBack.addEventListener('click',function(e){if(e.target===modalBack)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* author */
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('作者信息',
+      '<p>笔名：砚边客。长期从事古典文本的改写与整理，关注《红楼梦》中容易被忽略的人情细节。自 2024 年起连载《贾宝玉大战薛姨妈》，坚持每回不超过三千字的篇幅。</p>'+
+      '<p>创作理念：把人物放回日常，把冲突收进对话。作者认为贾宝玉大战薛姨妈这样的题目，本身就是一次对读者阅读习惯的邀约。</p>');
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('内容举报反馈',
+      '<p>如发现章节内容与描述不符、存在错别字或引用标注问题，请填写以下信息，我们会在一周内核对并回复。</p>'+
+      '<label for="rpType">问题类型</label>'+
+      '<input id="rpType" type="text" placeholder="如：引用标注有误、错别字、情节重复">'+
+      '<label for="rpDetail">具体说明</label>'+
+      '<textarea id="rpDetail" placeholder="请写明章节与具体位置"></textarea>'+
+      '<p style="margin-top:1rem"><button class="chip-btn" id="rpSend">提交反馈</button></p>');
+    document.getElementById('rpSend').addEventListener('click',function(){
+      closeModal();showToast('反馈已提交，感谢你的细致阅读');
+    });
+  });
+
+  /* submit */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿与建议入口',
+      '<p>欢迎投稿同人篇章、人物解析或创作手记，也可提出对《贾宝玉大战薛姨妈》后续情节的建议。</p>'+
+      '<label for="subName">署名</label>'+
+      '<input id="subName" type="text" placeholder="可用笔名">'+
+      '<label for="subText">投稿内容</label>'+
+      '<textarea id="subText" placeholder="章节提纲或正文节选"></textarea>'+
+      '<p style="margin-top:1rem"><button class="chip-btn" id="subSend">发送投稿</button></p>');
+    document.getElementById('subSend').addEventListener('click',function(){
+      closeModal();showToast('投稿已收到，编辑将在三个工作日内联系你');
+    });
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('on',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
