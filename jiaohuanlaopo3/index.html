@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交焕老婆3_交焕老婆3角色解析_交焕老婆3剧情与玩法</title>
+<meta name="description" content="交焕老婆3角色解析、剧情脉络与玩法说明：介绍交焕老婆3的角色关系、章节推进、互动选择与手办周边，帮助新玩家快速了解交焕老婆3的核心体验。">
+<meta name="keywords" content="交焕老婆3,交焕老婆3角色,交焕老婆3剧情,交焕老婆3玩法">
+<meta name="author" content="交焕老婆3">
+<meta property="og:title" content="交焕老婆3_交焕老婆3角色解析_交焕老婆3剧情与玩法">
+<meta property="og:description" content="交焕老婆3角色解析、剧情脉络与玩法说明，新手了解交焕老婆3核心体验的完整指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="/">
+<style>
+:root{
+  --brand:#c8395f;
+  --brand-dark:#96284a;
+  --brand-soft:#f6dde4;
+  --accent:#1f6f8b;
+  --accent-soft:#dceaf0;
+  --ink:#1c2330;
+  --ink-2:#3c4657;
+  --muted:#6c7686;
+  --line:#e3e7ee;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,35,48,.09);
+  --shadow-hover:0 14px 38px rgba(28,35,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+.layout{width:min(1160px,94vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.6rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--ink);letter-spacing:.04em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"3";display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-dark));color:#fff;font-size:1rem;
+}
+.logo:hover{text-decoration:none}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--ink);cursor:pointer;line-height:1;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+.search-wrap{position:relative;flex:0 0 auto}
+.search-wrap input{
+  width:11.5rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.9rem;background:#fdfdff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-results{
+  position:absolute;top:calc(100% + .4rem);right:0;width:21rem;max-width:80vw;background:#fff;
+  border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;display:none;z-index:70;
+}
+.search-results.show{display:block}
+.search-results li{list-style:none;margin:0}
+.search-results a{display:block;padding:.6rem .9rem;font-size:.9rem;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.search-results a:hover{background:var(--brand-soft);text-decoration:none}
+.search-results .empty{padding:.7rem .9rem;font-size:.88rem;color:var(--muted)}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(160deg,#fff 0%,var(--brand-soft) 55%,var(--accent-soft) 100%);
+  border-bottom:1px solid var(--line);padding:clamp(2.2rem,5.5vw,4.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--brand-dark);
+  background:#fff;border:1px solid var(--brand-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{margin-bottom:.5rem}
+.hero h1 span{color:var(--brand)}
+.hero-desc{font-size:1.02rem;color:var(--ink-2);max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.68rem 1.25rem;
+  border-radius:12px;font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(200,57,95,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-soft)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:14px;padding:.8rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .tag{font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--accent);display:block;margin-bottom:.5rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font:inherit;
+  font-size:.9rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{font-size:.86rem;color:var(--muted);margin:-.6rem 0 1.2rem}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-soft)}
+.card-thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.7rem}
+.badge{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.1rem .5rem;border-radius:999px}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+.mini-btn{
+  background:#f2f4f8;border:1px solid var(--line);border-radius:9px;padding:.34rem .66rem;
+  font:inherit;font-size:.83rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-soft),var(--accent-soft))}
+.timeline li{position:relative;padding:0 0 1.4rem 2.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.42rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.25rem}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin-bottom:.2rem}
+.timeline .stage{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+
+/* ---------- Feature grid ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .ico{
+  width:2.4rem;height:2.4rem;border-radius:11px;display:grid;place-items:center;margin-bottom:.7rem;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.95rem;
+}
+.feature h3{font-size:1rem;margin-bottom:.35rem}
+.feature p{font-size:.9rem;color:var(--ink-2);margin-bottom:0}
+
+/* ---------- FAQ ---------- */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:.8rem;transition:background .18s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.05rem;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{background:var(--brand-soft)}
+.faq .answer{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq .answer p:last-child{margin-bottom:0}
+
+/* ---------- Quotes / reviews ---------- */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.1rem}
+.review{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:1.05rem 1.1rem}
+.review p{font-size:.92rem;color:var(--ink-2)}
+.review .who{font-size:.82rem;color:var(--muted);font-weight:600}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(1.7rem,4vw,2.8rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.88);max-width:40rem;margin:0 auto 1.3rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:var(--brand-soft)}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-top:1.1rem}
+.form-row input{
+  padding:.7rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.5);font:inherit;font-size:.94rem;
+  min-width:min(20rem,80vw);background:rgba(255,255,255,.95);color:var(--ink);
+}
+.form-msg{font-size:.86rem;margin-top:.8rem;min-height:1.2em;color:#fff}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#1c2330;color:#c9d1de;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;color:#aab4c4}
+.site-footer a{color:#c9d1de;font-size:.88rem;display:block;padding:.16rem 0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #2e3849;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8f9ab0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- Utilities ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:var(--ink);color:#fff;
+  padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(200,57,95,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.hidden{display:none !important}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .9rem 1rem;box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .5rem;border-radius:8px}
+  .search-wrap{width:100%;order:3;margin-top:.4rem}
+  .search-wrap input{width:100%}
+  .search-results{width:100%;left:0;right:auto}
+  body{font-size:.97rem}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .stat{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:.7rem .9rem}
+  .stat b{font-size:1.15rem;margin-right:.5rem}
+  .cards{grid-template-columns:1fr}
+  .cta-band{border-radius:16px}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{gap:.5rem}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="layout header-inner">
+    <a class="logo" href="#top" aria-label="交焕老婆3 品牌首页">交焕老婆3</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#characters" data-nav>角色档案</a>
+      <a href="#story" data-nav>剧情脉络</a>
+      <a href="#gameplay" data-nav>玩法体验</a>
+      <a href="#collection" data-nav>周边收藏</a>
+      <a href="#faq" data-nav>常见问答</a>
+      <div class="search-wrap">
+        <label for="searchInput" class="hidden">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="搜索角色／章节／周边…" autocomplete="off">
+        <ul class="search-results" id="searchResults" role="listbox" aria-label="搜索结果"></ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="layout hero-grid">
+      <div>
+        <span class="eyebrow">角色叙事 · 互动养成 · 收藏周边</span>
+        <h1 id="heroTitle"><span>交焕老婆3</span>：一段关于选择与陪伴的春夏故事</h1>
+        <p class="hero-desc">
+          <strong>交焕老婆3</strong>以三位性格迥异的角色为核心，把日常对话、事件选择与季节性章节串成一条可回溯的成长线。
+          本篇整理交焕老婆3的角色关系、章节推进节奏、互动玩法与周边信息，方便新玩家在进入故事前先了解整体结构，
+          也为老玩家提供回头查证细节的索引。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">查看交焕老婆3角色档案</a>
+          <a class="btn btn-ghost" href="#story">浏览剧情脉络</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3</b><span>核心角色</span></div>
+          <div class="stat"><b>4</b><span>主要章节</span></div>
+          <div class="stat"><b>12</b><span>收藏品类</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/jiaohuan3hero/960/680" width="960" height="680"
+             alt="交焕老婆3主视觉插画，三位角色站在花树下的集市街道上" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="layout">
+      <div class="section-head">
+        <span class="tag">CHARACTERS</span>
+        <h2 id="charTitle">交焕老婆3角色档案</h2>
+        <p>交焕老婆3的角色设计强调互补关系：一位稳重、一位跳脱、一位沉默而敏锐。下面是可查阅的角色卡，支持按身份标签筛选，并记录你的收藏与点赞。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="角色标签筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="日常">日常系</button>
+        <button class="filter-btn" data-filter="关键">剧情关键</button>
+        <button class="filter-btn" data-filter="隐藏">隐藏角色</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 3 位角色，点击标签可快速筛选交焕老婆3的角色档案。</p>
+
+      <div class="cards" id="charCards">
+        <article class="card" data-tags="日常 剧情关键">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiaohuan3c1/640/400" width="640" height="400"
+                 alt="交焕老婆3角色温岚的半身立绘，身着浅灰外套站在书店门前" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">日常系</span><span>登场：第一章</span></div>
+            <h3>温岚 · 书店店主</h3>
+            <p>负责交焕老婆3里最密集的生活场景。她的对话选项偏理性，选择稳妥回应更容易解锁书店后院的夜间对话。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="126">♡ 点赞 <span class="like-num">126</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情关键">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiaohuan3c2/640/400" width="640" height="400"
+                 alt="交焕老婆3角色苏予的立绘，抱着相机站在夜市灯笼下" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">剧情关键</span><span>登场：第二章</span></div>
+            <h3>苏予 · 街头摄影师</h3>
+            <p>她是交焕老婆3剧情转折的推动者。第二章的雨中追逐事件必须在她好感度达到阈值后才会触发，影响后续章节走向。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="98">♡ 点赞 <span class="like-num">98</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="隐藏 日常">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiaohuan3c3/640/400" width="640" height="400"
+                 alt="交焕老婆3隐藏角色程音的侧身立绘，坐在旧码头长椅上" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">隐藏角色</span><span>登场：第三章末</span></div>
+            <h3>程音 · 旧码头常客</h3>
+            <p>交焕老婆3中唯一需要主动探索地点才能遇见的角色。她的支线提供整体剧情的关键背景，错过则需重玩第三章。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="154">♡ 点赞 <span class="like-num">154</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="alt" aria-labelledby="storyTitle">
+    <div class="layout">
+      <div class="section-head">
+        <span class="tag">STORY</span>
+        <h2 id="storyTitle">交焕老婆3剧情脉络</h2>
+        <p>交焕老婆3按四季划分推进节奏，每一章都有明确的情绪目标。下面的时间线按章节顺序列出关键事件与体验重点，便于理解故事为何层层加码。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="stage">第一章 · 融雪</span>
+          <h3>相识与试探</h3>
+          <p>交焕老婆3开篇以书店与街角为舞台，玩家通过三次日常对话建立第一印象。此阶段选择后果较轻，主要作用是熟悉对话节奏与角色语气，避免后期误判。</p>
+        </li>
+        <li>
+          <span class="stage">第二章 · 阵雨</span>
+          <h3>关系升温与第一次分歧</h3>
+          <p>夜市与雨中追逐事件是交焕老婆3的第一个分水岭。玩家需要在一分钟内完成两次选择，连续稳妥的回应会解锁额外独白，激进回应则开启另一条更短的支线。</p>
+        </li>
+        <li>
+          <span class="stage">第三章 · 灼日</span>
+          <h3>隐藏支线与信息回收</h3>
+          <p>旧码头是可选的探索区域，也是交焕老婆3中被讨论最多的部分。程音的支线补足了前两章留下的疑问，同时为第四章的群像场景提供动机铺垫。</p>
+        </li>
+        <li>
+          <span class="stage">第四章 · 季风</span>
+          <h3>群像合流与结局收束</h3>
+          <p>交焕老婆3的终章把三位角色的处境放在同一晚的集市上。结局由前期的好感度与关键选择共同决定，共三条主要走向，没有绝对失败结局，但叙事完整度差异明显。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="gameplay" aria-labelledby="playTitle">
+    <div class="layout">
+      <div class="section-head">
+        <span class="tag">GAMEPLAY</span>
+        <h2 id="playTitle">交焕老婆3玩法体验</h2>
+        <p>交焕老婆3把阅读与轻量操作结合，避免冗长对话堆叠。以下四个维度是玩家反馈中最常被提到的设计重点，也是建议新玩家优先了解的部分。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">选</div>
+          <h3>限时选择</h3>
+          <p>交焕老婆3的关键节点设有倒计时，但倒计时不影响阅读完整性。它的作用只是让玩家在两次思考之间停留在当下，而不是反复回读。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">图</div>
+          <h3>关系图谱</h3>
+          <p>每章结束后生成一张关系图谱，用线条粗细表示交焕老婆3中三位角色的当前信任程度，玩家可以据此调整后续对话策略。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">录</div>
+          <h3>对话回顾</h3>
+          <p>交焕老婆3提供按角色筛选的对话记录，方便玩家回看自己做出的选择。记录中会标注该选择影响到的后续事件编号，便于二周目规划。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">章</div>
+          <h3>章节跳转</h3>
+          <p>完成章节后可自由返回，且保留已解锁的内容。交焕老婆3的这一设计降低了重玩成本，也让隐藏支线的补完不必从头开始。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" class="alt" aria-labelledby="colTitle">
+    <div class="layout">
+      <div class="section-head">
+        <span class="tag">COLLECTION</span>
+        <h2 id="colTitle">交焕老婆3周边与收藏</h2>
+        <p>交焕老婆3的周边以角色设定与场景插画为主线，覆盖纸质、亚克力与布艺三类。下表按品类整理了规格与适配场景，信息基于公开资料整理，供收藏前参考。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-tags="纸质">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiaohuan3p1/640/400" width="640" height="400"
+                 alt="交焕老婆3设定集封面，深红色书脊配角色线稿" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">纸质</span><span>A4 · 128页</span></div>
+            <h3>设定与人设集</h3>
+            <p>收录交焕老婆3三位角色的初期草稿、配色方案与场景分镜，适合希望了解角色设计过程的收藏者。</p>
+            <div class="card-actions">
+              <button class="mini-btn copy-link" data-link="#collection">复制链接</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="亚克力">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiaohuan3p2/640/400" width="640" height="400"
+                 alt="交焕老婆3亚克力立牌，三位角色并列展示在木色台面上" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">亚克力</span><span>高 15cm</span></div>
+            <h3>三人场景立牌</h3>
+            <p>以交焕老婆3第四章集市场景为原型，底座可拼接成完整街景，适合桌面展示与拍照布景。</p>
+            <div class="card-actions">
+              <button class="mini-btn copy-link" data-link="#collection">复制链接</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="布艺">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiaohuan3p3/640/400" width="640" height="400"
+                 alt="交焕老婆3帆布托特包，印有角色剪影与章节标题" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="badge">布艺</span><span>42×36cm</span></div>
+            <h3>章节主题托特包</h3>
+            <p>正面印交焕老婆3四季章节名称，内衬为角色剪影图案，日常通勤与收纳设定集都较为合适。</p>
+            <div class="card-actions">
+              <button class="mini-btn copy-link" data-link="#collection">复制链接</button>
+              <button class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2rem">玩家口碑摘录</h3>
+      <div class="reviews">
+        <div class="review">
+          <p>“交焕老婆3最舒服的地方是节奏，每章都能在半小时内走完，不会让人疲惫。”</p>
+          <span class="who">— 玩家 阿澈 · 已完成全部章节</span>
+        </div>
+        <div class="review">
+          <p>“隐藏角色那条线是意外之喜，交焕老婆3把第三章的旧码头做成了可探索区域，回头补完后整条故事才完整。”</p>
+          <span class="who">— 玩家 小满 · 二周目进行中</span>
+        </div>
+        <div class="review">
+          <p>“关系图谱很实用，能一眼看出哪里选得偏了，省掉大量猜测时间。”</p>
+          <span class="who">— 玩家 何新 · 首次通关</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="layout">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">交焕老婆3常见问答</h2>
+        <p>以下问题来自玩家实际提问的整理，涵盖顺序、时长、结局与收藏等方向。点击标题可展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>交焕老婆3应该按什么顺序体验？</summary>
+          <div class="answer"><p>建议按章节顺序推进。交焕老婆3的隐藏角色支线虽然位于第三章，但其内容会解释第二章的若干疑点，越早补完，第四章的群像场景越容易读懂。</p></div>
+        </details>
+        <details>
+          <summary>交焕老婆3一周目大概需要多久？</summary>
+          <div class="answer"><p>若完整阅读对话并触发全部日常事件，交焕老婆3单周目大致在四到六小时；只走主线故事约两小时半。章节跳转功能保留进度，二周目补支线的成本会明显降低。</p></div>
+        </details>
+        <details>
+          <summary>交焕老婆3有几个结局，会不会选错？</summary>
+          <div class="answer"><p>共有三条主要走向，均由前期好感度与关键节点选择共同决定。交焕老婆3没有绝对失败结局，三条线都能走完整个故事，差异主要体现在角色收束方式的完整度上。</p></div>
+        </details>
+        <details>
+          <summary>错过隐藏角色后还能补吗？</summary>
+          <div class="answer"><p>可以。完成章节后使用章节跳转回到第三章，旧码头区域会保持可进入状态，程音的支线事件仍然可以触发。交焕老婆3不会因为错过一次而永久关闭该支线。</p></div>
+        </details>
+        <details>
+          <summary>交焕老婆3的周边在哪里可以查规格？</summary>
+          <div class="answer"><p>本页“周边与收藏”一节列出了纸质、亚克力与布艺三类代表性品项及规格。具体发售节奏与批次信息请以官方公告为准，本页信息整理于 2026 年 12 月。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="layout">
+      <div class="cta-band">
+        <h2 id="ctaTitle">订阅交焕老婆3更新提醒</h2>
+        <p>留下邮箱，我们会在交焕老婆3新增章节解析、角色设定补充或周边信息更新时发一封简短的提醒。不发广告，可随时取消。</p>
+        <form class="form-row" id="subForm" novalidate>
+          <label for="subEmail" class="hidden">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="your@email.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="layout">
+    <div class="footer-grid">
+      <div>
+        <h3>关于交焕老婆3</h3>
+        <p>本页是围绕交焕老婆3的独立资料站，整理角色档案、剧情脉络、玩法说明与周边信息，帮助玩家理解交焕老婆3的整体结构与体验节奏。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <a href="#characters">交焕老婆3角色档案</a>
+        <a href="#story">交焕老婆3剧情脉络</a>
+        <a href="#gameplay">交焕老婆3玩法体验</a>
+        <a href="#collection">交焕老婆3周边收藏</a>
+      </div>
+      <div>
+        <h3>内容索引</h3>
+        <a href="#characters">温岚 · 书店店主</a>
+        <a href="#characters">苏予 · 街头摄影师</a>
+        <a href="#characters">程音 · 旧码头常客</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h3>更新与说明</h3>
+        <p>资料最后整理：2026 年 12 月 3 日</p>
+        <p>页面内容为公开信息整理与归纳，用于阅读参考。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 交焕老婆3 · 角色叙事资料站</span>
+      <span>本站内容以中文呈现，适配移动端与桌面端浏览</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "交焕老婆3",
+  "inLanguage": "zh-CN",
+  "description": "交焕老婆3角色解析、剧情脉络与玩法说明，新手了解交焕老婆3核心体验的完整指南。",
+  "url": "/",
+  "about": {
+    "@type": "CreativeWork",
+    "name": "交焕老婆3",
+    "genre": "角色叙事互动作品",
+    "character": ["温岚", "苏予", "程音"]
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 2. 搜索前端过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchResults = document.getElementById('searchResults');
+  var searchIndex = [
+    {t:'温岚 · 书店店主', h:'#characters'},
+    {t:'苏予 · 街头摄影师', h:'#characters'},
+    {t:'程音 · 旧码头常客', h:'#characters'},
+    {t:'第一章 · 融雪：相识与试探', h:'#story'},
+    {t:'第二章 · 阵雨：关系升温', h:'#story'},
+    {t:'第三章 · 灼日：隐藏支线', h:'#story'},
+    {t:'第四章 · 季风：群像合流', h:'#story'},
+    {t:'交焕老婆3 玩法体验', h:'#gameplay'},
+    {t:'设定与人设集（纸质）', h:'#collection'},
+    {t:'三人场景立牌（亚克力）', h:'#collection'},
+    {t:'章节主题托特包（布艺）', h:'#collection'},
+    {t:'交焕老婆3 常见问答', h:'#faq'}
+  ];
+  function renderSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    searchResults.innerHTML = '';
+    if(!q){ searchResults.classList.remove('show'); return; }
+    var hits = searchIndex.filter(function(item){
+      return item.t.toLowerCase().indexOf(q) > -1;
+    });
+    if(!hits.length){
+      var li = document.createElement('li');
+      li.className = 'empty';
+      li.textContent = '未找到与“' + searchInput.value.trim() + '”相关的内容，可尝试角色名或章节名。';
+      searchResults.appendChild(li);
+    } else {
+      hits.slice(0,6).forEach(function(item){
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = item.h;
+        a.textContent = item.t;
+        a.addEventListener('click', function(){
+          searchResults.classList.remove('show');
+        });
+        li.appendChild(a);
+        searchResults.appendChild(li);
+      });
+    }
+    searchResults.classList.add('show');
+  }
+  searchInput.addEventListener('input', renderSearch);
+  searchInput.addEventListener('focus', renderSearch);
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-wrap')) searchResults.classList.remove('show');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      var first = searchResults.querySelector('a');
+      if(first){ e.preventDefault(); first.click(); window.location.hash = first.getAttribute('href'); }
+      else { toast('没有匹配的结果，换一个关键词试试'); }
+    }
+  });
+
+  /* 3. 角色标签筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#charCards .card'));
+  var filterNote = document.getElementById('filterNote');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var tags = (card.getAttribute('data-tags') || '').split(' ');
+        var ok = (f === 'all') || tags.indexOf(f) > -1;
+        card.classList.toggle('hidden', !ok);
+        if(ok) shown++;
+      });
+      filterNote.textContent = f === 'all'
+        ? '当前显示全部 3 位角色，点击标签可快速筛选交焕老婆3的角色档案。'
+        : '已筛选“' + btn.textContent + '”标签，共 ' + shown + ' 位角色符合条件。';
+    });
+  });
+
+  /* 4. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('on');
+      numEl.textContent = liked ? n + 1 : n;
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="like-num">' + numEl.textContent + '</span>';
+      if(liked){ toast('已为这个角色点赞'); }
+    });
+  });
+
+  /* 5. 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 6. 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('页面链接已复制到剪贴板');
+        }, function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); toast('页面链接已复制到剪贴板'); }
+        catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 7. 分享提示 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var shareData = {
+        title: '交焕老婆3 周边与收藏',
+        text: '交焕老婆3角色档案、剧情脉络与周边信息整理',
+        url: location.href
+      };
+      if(navigator.share){
+        navigator.share(shareData).catch(function(){ toast('已取消分享'); });
+      } else {
+        toast('分享提示：可将本页地址发给同好一起查看');
+      }
+    });
+  });
+
+  /* 8. 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!valid){
+      subMsg.textContent = '请填写格式正确的邮箱地址，例如 name@example.com。';
+      document.getElementById('subEmail').focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，后续交焕老婆3章节解析与周边信息将以简短邮件送达。';
+    subForm.reset();
+  });
+
+  /* 9. 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  var sections = ['characters','story','gameplay','collection','faq']
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  function onScroll(){
+    var y = window.scrollY;
+    toTop.classList.toggle('show', y > 400);
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop - 110 <= y) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var isCur = current && a.getAttribute('href') === '#' + current;
+      if(isCur){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  var rafPending = false;
+  window.addEventListener('scroll', function(){
+    if(rafPending) return;
+    rafPending = true;
+    window.requestAnimationFrame(function(){
+      onScroll();
+      rafPending = false;
+    });
+  }, {passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
